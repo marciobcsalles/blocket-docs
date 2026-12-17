@@ -16,9 +16,16 @@ dados para servidores de terceiros.
 Android nativo.
 
 ## Status
-Em produção.
+Em produção, disponível na [Google Play](https://play.google.com/store/apps/details?id=com.blocket.android).
 Site: [blocket.com.br](https://blocket.com.br) · [Política de privacidade](https://marciobcsalles.github.io/blocket-privacy/)
 
-> _Código-fonte privado. Este repositório é a documentação pública do produto._
+## Telas
 
-<!-- TODO: adicionar print/GIF da tela principal e o link da Google Play -->
+<p>
+  <img src="assets/blocket-1.png" width="24%" alt="Início — bloqueio ativado" />
+  <img src="assets/blocket-2.png" width="24%" alt="Resumo do dia" />
+  <img src="assets/blocket-4.png" width="24%" alt="Privacidade: sem IA, sem gravação, sem nuvem" />
+  <img src="assets/blocket-3.png" width="24%" alt="Grátis e premium" />
+</p>
+
+> _Código-fonte privado. Este repositório é a documentação pública do produto._
